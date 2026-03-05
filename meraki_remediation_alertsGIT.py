@@ -69,7 +69,7 @@ LOGO_PATH = r"C:\LOGS\Meraki\<ORG_NAME>Logo.png"
 # Comment out any entry you do not want applied.
 TARGET_EMAILS = [
     "helpdesk@<ORG_DOMAIN>",
-    # "meraki@thinksecurenet.pagerduty.com",
+    # "meraki@<yourOrg's>pagerduty.com",
 ]
 
 # DRY_RUN: True = report only, no API writes. Set False to apply changes.
@@ -990,4 +990,5 @@ if DRY_RUN:
     print()
     print("  ** DRY RUN -- No changes were written to Meraki. **")
     print("  ** Set DRY_RUN = False and re-run to apply.       **")
+
 print("=" * 65)
